@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Top 10 Sports Bikes for 2025",
+    "category": "News",
+    "date": "2025-09-15",
+    "author": "Ravi Sharma",
+    "image": "./src/assets/blog0101.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Best Budget Commuter Bikes in India",
+    "category": "Review",
+    "date": "2025-08-20",
+    "author": "Neha Verma",
+    "image": "./src/assets/blog02.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Electric Bikes: Are They Worth It?",
+    "category": "Electric",
+    "date": "2025-07-12",
+    "author": "Arjun Mehta",
+    "image": "./src/assets/blog03.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Best Road Trips for Bikers in India",
+    "category": "Travel",
+    "date": "2025-08-05",
+    "author": "Priya Singh",
+    "image": "./src/assets/blog04.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Exploring Leh-Ladakh on Two Wheels",
+    "category": "Adventure",
+    "date": "2025-06-22",
+    "author": "Amit Raj",
+    "image": "./src/assets/blog05.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Top Bike-Friendly Routes in South India",
+    "category": "Travel",
+    "date": "2025-05-18",
+    "author": "Suman Patel",
+    "image": "./src/assets/blog06.jpg"
+  },
+  {
+    "id": 7,
+    "name": "5 Tips to Keep Your Bike Running Smoothly",
+    "category": "Tips",
+    "date": "2025-10-01",
+    "author": "Rohan Das",
+    "image": "./src/assets/blog07.jpg"
+  },
+  {
+    "id": 8,
+    "name": "How to Check Engine Oil in Your Bike",
+    "category": "Maintenance",
+    "date": "2025-09-10",
+    "author": "Vikas Jain",
+    "image": "./src/assets/blog08.jpg"
+  },
+  {
+    "id": 9,
+    "name": "When to Replace Your Bike Tyres",
+    "category": "Guide",
+    "date": "2025-08-28",
+    "author": "Tina George",
+    "image": "./src/assets/blog09.jpg"
+  }
+]

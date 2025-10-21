@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "TVS Raider",
+    "image": "/Image/raider.jpg",
+    "price": 700,
+    "door": "-",
+    "passenger": 2,
+    "transmission": "Manual",
+    "bags": 0
+  },
+  {
+    "id": 2,
+    "name": "Suzuki Gixxer SF",
+    "image": "/Image/gixxer.jpg",
+    "price": 900,
+    "door": "-",
+    "passenger": 2,
+    "transmission": "Manual",
+    "bags": 0
+  },
+  {
+    "id": 3,
+    "name": "Yamaha R15 V4",
+    "image": "/Image/r15.jpg",
+    "price": 1200,
+    "door": "-",
+    "passenger": 2,
+    "transmission": "Manual",
+    "bags": 0
+  },
+  {
+    "id": 4,
+    "name": "Hero Splendor Plus",
+    "image": "/Image/splendor.jpg",
+    "price": 500,
+    "door": "-",
+    "passenger": 2,
+    "transmission": "Manual",
+    "bags": 0
+  },
+  {
+    "id": 5,
+    "name": "Honda Activa 6G",
+    "image": "/Image/activa.jpg",
+    "price": 400,
+    "door": "-",
+    "passenger": 2,
+    "transmission": "Automatic",
+    "bags": 1
+  },
+  {
+    "id": 6,
+    "name": "Royal Enfield Classic 350",
+    "image": "/Image/bullet.jpg",
+    "price": 1500,
+    "door": "-",
+    "passenger": 2,
+    "transmission": "Manual",
+    "bags": 1
+  },
+  {
+    "id": 7,
+    "name": "TVS Apache RTR 160",
+    "image": "/Image/tvs-apache.jpg",
+    "price": 850,
+    "door": "-",
+    "passenger": 2,
+    "transmission": "Manual",
+    "bags": 0
+  }
+]
